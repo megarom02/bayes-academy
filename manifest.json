@@ -1,0 +1,16 @@
+{
+  "name": "Bayes Academy • MS2506",
+  "short_name": "Bayes Academy",
+  "description": "Bayesian statistics in 40 interactive steps with automatic progress saving.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6446cf",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
